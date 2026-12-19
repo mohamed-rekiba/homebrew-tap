@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/octo-sts/app/refs/heads/main/pkg/octosts/octosts.TrustPolicy.json
+issuer: https://token.actions.githubusercontent.com
+subject: repo:mohamed-rekiba/cloudkit-cli:ref:refs/heads/main
+claim_pattern:
+  job_workflow_ref: mohamed-rekiba/cloudkit-cli/\.github/workflows/release\.yml@refs/heads/main
+permissions:
+  contents: write
